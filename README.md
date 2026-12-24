@@ -9,17 +9,17 @@
 
 Hey, I'm Divyansh 👋
 
-Full-stack engineer with 5 years of experience. I specialize in building scalable APIs and distributed systems using Node.js, NestJS, and TypeScript — and I'm actively transitioning into ML/AI engineering.
+I build AI agents for marketing teams at Adobe, as Senior Manager - Technology Services (via Constrique). I'm a senior backend engineer with 5+ years of experience, specializing in scalable APIs and distributed systems using Node.js, NestJS, and TypeScript.
 
 I publish open-source npm packages, contribute to backend tooling, and document everything I build. When I'm not shipping code, I'm making tech content or exploring new ways to break and rebuild systems.
 
 |                      |                                                                                                           |
 | -------------------- | --------------------------------------------------------------------------------------------------------- |
-| 🤖 **Currently**     | Deep-diving into Claude Code, building AI-native backend tooling and MCP integrations                     |
-| 🌱 **Transitioning** | ML/AI engineering — LLMs, agents, and applied AI systems                                                  |
+| 🤖 **Currently**     | Building and maintaining AI agents for marketing use cases with the Global Marketing Labs team at Adobe   |
+| 🌱 **Exploring**     | Claude Code, MCP integrations, and AI-native backend tooling                                              |
 | 📦 **Open source**   | 3 npm packages, a Claude Code plugin, and a Swiggy MCP server — all open source on GitHub                 |
 | 📄 **Published**     | IEEE paper on photovoltaic systems                                                                        |
-| 📬 **Open to**       | Remote full-time backend or AI/ML engineering roles                                                       |
+| 📬 **Open to**       | Conversations about AI agents, backend engineering, and open source                                       |
 
 ---
 
@@ -85,6 +85,6 @@ A high-performance URL shortener library for Node.js, written in TypeScript with
 ---
 
 <p align="center">
-  <i>Open to remote full-time backend or AI/ML roles — let's build something.</i><br/>
+  <i>Always happy to talk AI agents, backend engineering, and open source — let's build something.</i><br/>
   <a href="mailto:divyanshjais8@gmail.com">divyanshjais8@gmail.com</a> · <a href="https://linkedin.com/in/divyanshjaiswal">LinkedIn</a> · <a href="https://divyansh-jaiswal.netlify.app/">Portfolio</a>
 </p>
